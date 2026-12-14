@@ -25,3 +25,5 @@ policy evaluation; NLP and large language models for economic research.
 **Contact:** [s.nardandrea@campus.unimib.it](mailto:s.nardandrea@campus.unimib.it)
 
 [Download my CV](/files/Nardandrea_CV.pdf)
+
+**Outside research:** I love animals, traveling and painting.
