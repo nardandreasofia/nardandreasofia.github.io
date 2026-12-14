@@ -37,13 +37,3 @@ Cedefop/OECD publication.
 
 **Dual education under the PNRR: Evaluating individual and firm returns**<br>
 (with Simona L. Comi). VISIT-INPS PNRR-Lavoro Programme.
-
-## Policy Reports
-
-- Comi, S. L., Grasseni, M., Nardandrea, S., & Pirovano, C. (2026). *La presa in carico dei servizi
-  per l'impiego facilita l'inserimento lavorativo delle persone in cerca di occupazione?* Missione
-  valutativa n. 36, Regional Council of Lombardy.
-- Origo, F. M., Comi, S. L., Anindita, A., Nardandrea, S., Segato, F., & Zanzottera, C. (2026).
-  *Carriere ITS in Lombardia*. Research report for Regione Lombardia.
-- Reports and notes on the Lombardy labor market for PoliS-Lombardia (2024–2025): see my
-  [CV](/files/Nardandrea_CV.pdf).
