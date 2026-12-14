@@ -20,6 +20,8 @@ associated with higher wages, while social and management skills show no signifi
 of the return to technical skills comes from skills that are not explicitly listed in the curricula.
 </details>
 
+&nbsp;
+
 *Presented at:* RESKILL Workshop, European Commission JRC (2027); AEDE Pan-American Meeting (2026);
 AIEL (2026); International VPET Leading House Conference (2026).
 
