@@ -8,8 +8,8 @@ author_profile: true
 
 **Reading between the lines: The labor market returns to skills in tertiary vocational education**<br>
 (with Simona L. Comi, Federica M. Origo and Federico Segato)<br>
-*Economics of Education Working Paper Series* 0263, University of Zurich, 2026.
-[Working paper](https://ideas.repec.org/p/iso/educat/0263.html) · Under review
+*IZA Discussion Paper* No. 19152, 2026; *Economics of Education Working Paper Series* 0263, University of Zurich, 2026.
+[IZA Discussion Paper](https://docs.iza.org/dp19152.pdf) · [UZH Working Paper](https://ideas.repec.org/p/iso/educat/0263.html) · Under review
 
 <details>
 <summary>Abstract</summary>
