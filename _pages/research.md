@@ -23,17 +23,21 @@ of the return to technical skills comes from skills that are not explicitly list
 *Presented at:* RESKILL Workshop, European Commission JRC (2027); AEDE Pan-American Meeting (2026);
 AIEL (2026); International VPET Leading House Conference (2026).
 
-## Work in Progress
+## Doctoral Thesis
 
-**Management practices in tertiary vocational education: Evidence from Italian ITS Academy foundations**<br>
-(with Simona L. Comi, Federica M. Origo and Federico Segato)<br>
-Accepted at the Colloquium on Personnel Economics (COPE 2027), Tokyo.
+**Three Essays on Tertiary Technical and Vocational Education: Skills, Management Practices, and Work-Based Learning**<br>
+Ph.D. in Business for Society, University of Milan-Bicocca. Supervisor: Simona Lorena Comi; co-supervisor: Federica Maria Origo.
 
-**Apprenticeships in tertiary vocational education and AI exposure**<br>
-Accepted for the Cedefop/OECD Symposium *Apprenticeships in the age of AI* (2027) and the joint
-Cedefop/OECD publication.
+<details>
+<summary>Abstract</summary>
 
-**The impact of hiring incentives on firm performance: Evidence from the Lazio Region**
+<p>This thesis studies the ITS Academies, the tertiary tier of vocational education and training (VET) in Italy. Following the dual VET systems of countries such as Germany and Switzerland, they involve employers in every phase of the “curriculum value chain”, from the design of curricula to the organization of programs and the work-based learning of students. All programs lead to the same diploma, yet graduates experience different labor-market outcomes. Focusing on Lombardy, the largest regional ITS system, and using administrative records that link students to their employment histories, the thesis investigates in which phases of the chain these differences originate.</p>
 
-**Dual education under the PNRR: Evaluating individual and firm returns**<br>
-(with Simona L. Comi). VISIT-INPS PNRR-Lavoro Programme.
+<p><strong>Chapter 1 – Skills.</strong> The first chapter shows that the value of a vocational diploma depends on the skills that curricula teach. Using a large language model (LLM), it maps curricula onto the European Skills, Competences, Qualifications and Occupations (ESCO) taxonomy. Technical and transversal skills are associated with higher wages, and, for technical skills, the return lies in content not explicitly stated in the curriculum.</p>
+
+<p><strong>Chapter 2 – Management practices.</strong> The second chapter measures the management practices of ITS foundations through structured interviews. Better-managed foundations receive higher scores in the national course evaluation conducted by INDIRE, on which part of their public funding depends, and their graduates are more likely to be employed and, when employed, to hold skilled occupations. An LLM used as a second coder of the interviews leads to the same conclusions while substantially reducing costs.</p>
+
+<p><strong>Chapter 3 – Work-based learning.</strong> The third chapter compares students who complete their work-based learning as apprentices or as interns. The apprenticeship does not increase employment but raises the probability of holding a permanent contract and, less robustly, earnings, especially in productive training firms.</p>
+
+<p>Taken together, the results suggest that outcomes are better where the link with employers is put into practice more effectively, and that differences emerge mainly in the quality of employment rather than in employment itself.</p>
+</details>
