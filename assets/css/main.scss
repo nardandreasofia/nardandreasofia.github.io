@@ -36,3 +36,10 @@
     "layout/archive",
     "layout/sidebar"
 ;
+
+/* Custom: wider left sidebar so the full email address fits */
+@media (min-width: 925px) {
+  .sidebar { min-width: 210px; }
+  .page .page__inner-wrap { padding-left: 35px; }
+  .author__urls li, .author__urls a[href^="mailto"] { white-space: nowrap !important; }
+}
