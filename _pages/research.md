@@ -25,6 +25,21 @@ of the return to technical skills comes from skills that are not explicitly list
 *Presented at:* RESKILL Workshop, European Commission JRC (2027); AEDE Pan-American Meeting (2026);
 AIEL (2026); International VPET Leading House Conference (2026).
 
+## Work in Progress
+
+**Management practices in tertiary vocational education: Evidence from Italian ITS Academy foundations**<br>
+(with Simona L. Comi, Federica M. Origo and Federico Segato)<br>
+Accepted at the Colloquium on Personnel Economics (COPE 2027), Tokyo.
+
+**Apprenticeships in tertiary vocational education and AI exposure**<br>
+Accepted for the Cedefop/OECD Symposium *Apprenticeships in the age of AI* (2027) and the joint
+Cedefop/OECD publication.
+
+**The impact of hiring incentives on firm performance: Evidence from the Lazio Region**
+
+**Dual education under the PNRR: Evaluating individual and firm returns**<br>
+(with Simona L. Comi). VISIT-INPS PNRR-Lavoro Programme.
+
 ## Doctoral Thesis
 
 **Three Essays on Tertiary Technical and Vocational Education: Skills, Management Practices, and Work-Based Learning**<br>
