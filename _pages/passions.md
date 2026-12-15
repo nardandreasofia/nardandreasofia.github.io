@@ -16,9 +16,9 @@ Outside research, I love **traveling, animals and painting**.
 
 <div class="pgrid">
 <figure><img src="/images/travel-patagonia.jpg" alt="Torres del Paine, Chile"><figcaption>Torres del Paine, Chile</figcaption></figure>
-<figure><img src="/images/travel-rio.jpg" alt="Pedra da Gávea, Rio de Janeiro"><figcaption>Pedra da Gávea, Rio de Janeiro</figcaption></figure>
+<figure><img src="/images/travel-rio.jpg" alt="Pedra da Gávea, Brazil"><figcaption>Pedra da Gávea, Brazil</figcaption></figure>
 <figure><img src="/images/travel-edinburgh.jpg" alt="Edinburgh Castle, Scotland"><figcaption>Edinburgh Castle, Scotland</figcaption></figure>
 <figure><img src="/images/animals-dogs.jpg" alt="Argo, Achea and me"><figcaption>Argo, Achea and me</figcaption></figure>
 <figure><img src="/images/animals-foal.jpg" alt="Achea, Queen and Aria"><figcaption>Achea, Queen and Aria</figcaption></figure>
-<figure><img src="/images/painting-window.jpg" alt="My favorite of my paintings"><figcaption>My favorite of my paintings</figcaption></figure>
+<figure><img src="/images/painting-window.jpg" alt="One of my paintings"><figcaption>One of my paintings</figcaption></figure>
 </div>
