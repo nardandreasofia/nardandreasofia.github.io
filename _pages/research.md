@@ -32,12 +32,12 @@ AIEL (2026); International VPET Leading House Conference (2026).
 Accepted at the Colloquium on Personnel Economics (COPE 2027), Tokyo.
 
 **Apprenticeships in tertiary vocational education and AI exposure**<br>
-Accepted for the Cedefop/OECD Symposium *Apprenticeships in the age of AI* (2027) and the joint
-Cedefop/OECD publication.
+Accepted for poster presentation at the Cedefop/OECD Symposium *Apprenticeships in the age of AI*,
+Thessaloniki, 2027.
 
 **The impact of hiring incentives on firm performance: Evidence from the Lazio Region**
 
-**Dual education under the PNRR: Evaluating individual and firm returns**<br>
+**Dual education under the NRRP: Evaluating individual and firm returns**<br>
 (with Simona L. Comi). VISIT-INPS PNRR-Lavoro Programme.
 
 ## Doctoral Thesis
