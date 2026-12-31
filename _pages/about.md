@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a Ph.D. candidate in Business for Society (field: Economics) at the University of Milan-Bicocca, supervised by
+I am a Ph.D. candidate in Business for Society (field: Economics) at the University of Milano-Bicocca, supervised by
 Simona Lorena Comi and co-supervised by Federica Maria Origo. My dissertation is titled *Three Essays on Tertiary Technical and Vocational
 Education: Skills, Management Practices, and Work-Based Learning*. During my Ph.D. I was a visiting student at the Swiss Leading House VPET-ECON,
 University of Zurich (host: Uschi Backes-Gellner, 2026), and at the University of Surrey (host: Sandra McNally, 2025).
