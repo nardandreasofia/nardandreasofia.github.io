@@ -11,5 +11,5 @@ author_profile: true
   Intermediaries (2024–2025)
 - **Tutor**, Initial Training Program for Secondary School Teachers, University of Milano-Bicocca
   (2024–2026)
-- **Research Orientation Tutor**, M.Sc. in Management and Service Design, University of
+- **Research Orientation Tutor**, M.Sc. in Management and Services Design, University of
   Milano-Bicocca (2024)
