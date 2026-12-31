@@ -31,7 +31,7 @@ AIEL (2026); International VPET Leading House Conference (2026).
 (with Simona L. Comi, Federica M. Origo and Federico Segato)<br>
 Accepted at the Colloquium on Personnel Economics (COPE 2027), Tokyo.
 
-**Apprenticeships in tertiary vocational education and AI exposure**<br>
+**Apprenticeships in tertiary vocational education and AI exposure: Evidence from Italian ITS Academies**<br>
 Accepted for poster presentation at the Cedefop/OECD Symposium *Apprenticeships in the age of AI*,
 Thessaloniki, 2027.
 
